@@ -1,0 +1,21 @@
+<div class="map-container">
+  <div id="map"></div> 
+</div>
+
+<div class="info-box">
+  <h3>📍 Koordinat Waypoint Baru</h3>
+  <p>
+    <strong>Latitude:</strong>
+    <span *ngIf="clickedLat !== null; else noLat">{{ clickedLat | number: '1.6-6' }}</span>
+    <ng-template #noLat>N/A</ng-template>
+    <br>
+    <strong>Longitude:</strong>
+    <span *ngIf="clickedLon !== null; else noLon">{{ clickedLon | number: '1.6-6' }}</span>
+    <ng-template #noLon>N/A</ng-template>
+  </p>
+
+  <h3>🏠 Detail Alamat</h3>
+  <p>
+    {{ addressDetails }}
+  </p>
+</div>
